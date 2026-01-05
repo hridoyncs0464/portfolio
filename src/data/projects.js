@@ -1,8 +1,12 @@
+import digitalLifeImg from '../assets/DigitalLifelesson.png'
+import payBillImg from '../assets/Paybill.png'
+import portfolioImg from '../assets/PortfolioImg.png'
+
 const projects = [
   {
     id: 'digital-life-lessons',
     name: 'Digital Life Lessons',
-    image: '/src/assets/DigitalLifelesson.png',
+    image: digitalLifeImg,
     tech: ['React', 'Node', 'MongoDB', 'Firebase', 'Stripe'],
     brief: 'A subscription-based lessons platform with role-based dashboards and premium content.',
     live: 'https://digital-life-lessons-5c16e.web.app/',
@@ -14,7 +18,7 @@ const projects = [
   {
     id: 'utility-billing',
     name: 'Utility Bill Management System',
-    image: '/src/assets/Paybill.png',
+    image: payBillImg,
     tech: ['React', 'Node', 'MongoDB', 'Firebase'],
     brief: 'Admin and user dashboards for managing orders, payments and deliveries.',
     live: 'https://payutilitybill.web.app/',
@@ -26,7 +30,7 @@ const projects = [
   {
     id: 'portfolio-site',
     name: 'Personal Portfolio',
-    image: '/src/assets/PortfolioImg.png',
+    image: portfolioImg,
     tech: ['React', 'Vite', 'CSS'],
     brief: 'This portfolio site showcasing projects, skills, and contact information.',
     live: '#',

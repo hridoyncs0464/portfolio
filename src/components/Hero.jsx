@@ -1,4 +1,5 @@
 import React from 'react'
+import profilePhoto from '../assets/hridoyFormalPhoto.jpeg'
 
 export default function Hero(){
   return (
@@ -16,12 +17,12 @@ export default function Hero(){
         <div style={{marginTop:16,display:'flex',gap:10}}>
           <a className="card" href="https://github.com/hridoyncs0464" target="_blank" rel="noreferrer" style={{padding:'8px 12px',cursor:'pointer'}}>GitHub</a>
           <a className="card" href="https://www.linkedin.com/in/rashedul-islam-hridoy/" target="_blank" rel="noreferrer" style={{padding:'8px 12px',cursor:'pointer'}}>LinkedIn</a>
-          <a className="card" href="https://www.facebook.com/hridoyncs0464" target="_blank" rel="noreferrer" style={{padding:'8px 12px',cursor:'pointer'}}>FB</a>
+          <a className="card" href="https://www.facebook.com/rashedul.islam.hridoy.832257" target="_blank" rel="noreferrer" style={{padding:'8px 12px',cursor:'pointer'}}>FacebookB</a>
         </div>
       </div>
 
       <aside className="card hero-aside" style={{textAlign:'center'}}>
-        <img src="/src/assets/hridoyFormalPhoto.jpeg" alt="Profile" style={{width:220,height:220,borderRadius:12,objectFit:'cover'}}/>
+        <img src={profilePhoto} alt="Profile" style={{width:220,height:220,borderRadius:12,objectFit:'cover'}}/>
         <div style={{marginTop:10}}>
           <div style={{fontWeight:700}}>Rangpur, Bangladesh</div>
           <div style={{color:'var(--muted)'}}>rashedulislam13@niter.edu.bd</div>
