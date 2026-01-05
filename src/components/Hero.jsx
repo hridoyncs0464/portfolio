@@ -17,7 +17,7 @@ export default function Hero(){
         <div style={{marginTop:16,display:'flex',gap:10}}>
           <a className="card" href="https://github.com/hridoyncs0464" target="_blank" rel="noreferrer" style={{padding:'8px 12px',cursor:'pointer'}}>GitHub</a>
           <a className="card" href="https://www.linkedin.com/in/rashedul-islam-hridoy/" target="_blank" rel="noreferrer" style={{padding:'8px 12px',cursor:'pointer'}}>LinkedIn</a>
-          <a className="card" href="https://www.facebook.com/rashedul.islam.hridoy.832257" target="_blank" rel="noreferrer" style={{padding:'8px 12px',cursor:'pointer'}}>FacebookB</a>
+          <a className="card" href="https://www.facebook.com/rashedul.islam.hridoy.832257" target="_blank" rel="noreferrer" style={{padding:'8px 12px',cursor:'pointer'}}>Facebook</a>
         </div>
       </div>
 
